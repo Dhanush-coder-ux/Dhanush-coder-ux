@@ -4,7 +4,7 @@
 
 I build production-oriented backend services, AI/LLM applications, and multi-platform SaaS interfaces. My work centers on clean API design, asynchronous Python architectures, relational & vector data modeling, retrieval-augmented generation (RAG), and full-stack integration.
 
-[Portfolio](https://port-folio-three-ashy.vercel.app) · [GitHub](https://github.com/Dhanush-coder-ux)
+[GitHub](https://github.com/Dhanush-coder-ux)
 
 ---
 
@@ -64,5 +64,4 @@ I build production-oriented backend services, AI/LLM applications, and multi-pla
 
 Interested in **Python Backend**, **AI / LLM Application Engineering**, and **Full-Stack Developer** roles.
 
-- Portfolio: [port-folio-three-ashy.vercel.app](https://port-folio-three-ashy.vercel.app)
 - GitHub: [github.com/Dhanush-coder-ux](https://github.com/Dhanush-coder-ux)
